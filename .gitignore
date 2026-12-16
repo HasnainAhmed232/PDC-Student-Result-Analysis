@@ -1,0 +1,15 @@
+# Generated course datasets
+/data/
+
+# Compiled programs and object files
+/bin/
+*.o
+*.exe
+
+# Temporary/reporting files
+/.mplconfig/
+*.tmp
+*.log
+
+# Local environment secrets
+.env
