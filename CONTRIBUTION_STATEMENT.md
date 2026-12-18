@@ -1,15 +1,30 @@
 # Group Contribution Statement
 
-The teacher requires one paragraph per group member. Before submission, replace each prompt below with a specific, truthful account of that member's work. Mention concrete tasks such as implementation, testing, analysis, report writing, or presentation preparation only when that member actually completed them. Do not copy the same generic paragraph for both members.
-
 ## Muhammad Nouman Rana
 
-**Contribution:** [Describe the work Muhammad completed. Include the files or project tasks he worked on and any testing, analysis, or documentation he personally prepared.]
+Registration ID: 4968-FOC/BSCS/F23
+
+### Contribution
+
+Muhammad worked on the sequential implementation, CSV reading, statistics calculations, and OpenMP implementation. He carried out correctness testing across the four versions, checked the outputs against the sequential baseline, collected timing measurements, and prepared the project documentation, including the README and report.
 
 ## Hasnain Ahmed
 
-**Contribution:** [Describe the work Hasnain completed. Include the files or project tasks he worked on and any testing, analysis, or documentation he personally prepared.]
+Registration ID: 4980-FOC/BSCS/F23
 
----
+### Contribution
 
-The group should review these statements together and make sure they accurately represent the work submitted.
+Hasnain worked on the MPI and hybrid implementations, including distributing student records across processes and combining partial results. He reviewed the MPI and hybrid results, analyzed the measured speedup and efficiency, and reviewed the performance graphs.
+
+## Work Summary
+
+| Work | Muhammad Nouman Rana | Hasnain Ahmed |
+|---|---|---|
+| Sequential C | Implemented | Reviewed |
+| CSV reading and statistics | Implemented | Reviewed |
+| OpenMP | Implemented | Reviewed |
+| MPI | Reviewed | Implemented |
+| Hybrid MPI and OpenMP | Reviewed | Implemented |
+| Correctness testing | Tested all four versions and compared outputs | Reviewed MPI and hybrid results |
+| Performance testing | Collected timings | Analyzed speedup and efficiency |
+| Documentation | Prepared the README, setup instructions, and report | Reviewed performance results and graphs |

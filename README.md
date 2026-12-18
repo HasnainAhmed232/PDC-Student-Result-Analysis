@@ -3,7 +3,6 @@
 **Course:** CS-401 Parallel and Distributed Computing  
 **Language/tools:** C11, GCC, OpenMP, Open MPI  
 **Team:** Muhammad Nouman Rana and Hasnain Ahmed  
-**Group number:** not assigned
 
 This project reads a student-results CSV and calculates the same statistics in four ways: sequential C, OpenMP threads, MPI processes, and hybrid MPI plus OpenMP. The sequential program is the reference. Each parallel program must produce identical non-timing results.
 
@@ -32,7 +31,7 @@ Project/
 │   ├── output.c/.h              shared result printing
 │   └── gen_students.c           teacher-provided dataset generator
 ├── tests/                       small fixtures and expected outputs
-├── scripts/                     build checks, generation, benchmarks, reports
+├── scripts/                     data generation, checks, and benchmarks
 ├── data/                        generated CSVs (local only; excluded from ZIP)
 ├── results/
 │   ├── timings.csv              raw measured runs
@@ -43,10 +42,8 @@ Project/
 ├── .vscode/settings.json        optional editor settings
 ├── .gitignore                   files Git should ignore
 ├── Makefile                     build rules
-├── requirements-report.txt      Python packages for report generation
-├── CONTRIBUTION_STATEMENT.md    member contribution prompts
-├── README.md                    build, run, and project guide
-└── GroupNN_ResultAnalysis.zip   submission archive (replace NN when assigned)
+├── CONTRIBUTION_STATEMENT.md    member contributions
+└── README.md                    build, run, and project guide
 ```
 
 The submission ZIP contains `src/`, `tests/`, `scripts/`, `results/`, `report/`,
@@ -99,11 +96,9 @@ After correctness passes, collect measurements:
 
 ```sh
 bash scripts/benchmark.sh
-python scripts/analyze_results.py
-python scripts/make_report.py
 ```
 
-The benchmark script checks correctness first and records five runs per configuration in `results/timings.csv`. The analysis script computes medians and creates four PNG graphs under `results/graphs/`. The report script creates `report/ResultAnalysis_Report.pdf`. Matplotlib and ReportLab are needed only for the Python reporting scripts; install them with `python -m pip install -r requirements-report.txt` if needed.
+The benchmark script checks correctness first and records five runs per configuration in `results/timings.csv`.
 
 ## Implementation notes
 
@@ -120,6 +115,5 @@ For the 10-million-row dataset, measured median analysis times were 0.509416 s s
 
 ## Before submission
 
-1. Replace `NN` in the archive filename with the assigned group number.
-2. Complete the two contribution paragraphs truthfully in `CONTRIBUTION_STATEMENT.md`.
-3. Rebuild the ZIP from source, scripts, fixtures, results/graphs, report, and documentation. Exclude `data/` and compiled programs as required by the teacher.
+1. Review the contributions in `CONTRIBUTION_STATEMENT.md` together.
+2. Rebuild the ZIP from source, scripts, fixtures, results/graphs, report, and documentation. Exclude `data/` and compiled programs as required by the teacher.
